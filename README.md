@@ -1,5 +1,7 @@
 # Data Structures and Algorithms in Python
 
+> **Retired.** This Python exercise collection is preserved as a study reference. Use the topic index to browse the original solutions.
+
 A collection of Python solutions written while practicing data structures and algorithms. Open a topic folder and choose an exercise by name.
 
 ## Topic index
